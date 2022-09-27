@@ -92,6 +92,12 @@
     * I can view all the tokens listed on the TokenStats website. 
     * I can also click on the name of a Token to be redirected to the specified Token page.
 
+## Real-Time Price Updates
+
+### View Up-to-Date Price Information
+* As a logged in user, I want to be able to easily refresh price information, so that I have current financial information
+  * When I'm on any page of the website:
+    * I can easily access a 'refresh' button that will update the prices
 
 
 ## Search
