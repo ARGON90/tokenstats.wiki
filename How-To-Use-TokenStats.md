@@ -4,7 +4,7 @@ This app allows users to keep track of their cryptocurrency holdings.
 
 ## The Splash Page
 
-### The homepage presents three options to a user: Sign in as a Demo User, Sign up, or Login.
+### The splash page presents three options to a user: Sign in as a Demo User, Sign up, or Login.
 
 ![image](https://user-images.githubusercontent.com/54010874/194219120-5e9aebc7-96fb-42e9-b894-369c9b6eea14.png)
 
