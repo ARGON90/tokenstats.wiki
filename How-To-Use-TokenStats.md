@@ -1,6 +1,6 @@
 # How-To
 
-Token Stats allows users to keep track of their cryptocurrency holdings. To get started, head over to the [homepage](https://argon90-token-stats.herokuapp.com/tokens).
+Welcome to TokenStats! This app allows users to keep track of their cryptocurrency holdings.
 
 ## The Splash Page
 
