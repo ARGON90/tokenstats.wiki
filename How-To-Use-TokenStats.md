@@ -1,6 +1,6 @@
-# How-To
+# Welcome to TokenStats! 
 
-Welcome to TokenStats! This app allows users to keep track of their cryptocurrency holdings.
+This app allows users to keep track of their cryptocurrency holdings.
 
 ## The Splash Page
 
